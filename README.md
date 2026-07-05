@@ -2,6 +2,9 @@
 
 **Pixel Hills** is an interactive virtual learning lab for **Chemistry**, **Biology**, and **Physics**, built with React + Vite + TypeScript. The marketing landing page includes promotional offers and volume-discount tiers for schools, enterprises, and governments.
 
+# live demo:
+https://wondrous-sopapillas-dc4d45.netlify.app/
+
 ## Features
 
 ### Chemistry (complete)
